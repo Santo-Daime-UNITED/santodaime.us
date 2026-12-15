@@ -164,3 +164,5 @@ table.subst { width: 100%; border-collapse: collapse; font-size: .92rem; margin-
   input[type=date]::-webkit-calendar-picker-indicator { display: none; }
   input.is-empty { color: transparent; }
 }
+.send-to { background: #fff; border: 1px solid var(--line); border-left: 3px solid var(--water); border-radius: 4px; padding: 14px 18px; color: var(--ink) !important; }
+.send-to a { color: var(--water); }
