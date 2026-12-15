@@ -224,3 +224,7 @@ h3 {
 .values .value:nth-child(3) { border-top-color: var(--flag-green); }
 .values .value:nth-child(3) .num { color: var(--green); }
 .contact-card a:not(.btn) { color: var(--sun); }
+
+.mission-wrap { max-width: 820px; margin-bottom: 64px; }
+.values-title { font-size: clamp(1.6rem, 3vw, 2.1rem); margin: 0; }
+.two-col p.eyebrow { color: var(--gold); }
