@@ -203,3 +203,14 @@ h3 {
       #161a40;
   }
 }
+
+.brand-trail { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.brand-trail .sep { color: var(--gold); font-size: 1.2rem; }
+.brand-sub {
+  font-family: var(--serif); font-size: 1.35rem; font-weight: 500;
+  color: var(--water); text-decoration: none; white-space: nowrap;
+}
+@media (max-width: 480px) {
+  .brand, .brand-sub { font-size: 1.1rem; }
+  .brand-trail { gap: 8px; }
+}
