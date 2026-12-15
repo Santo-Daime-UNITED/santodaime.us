@@ -229,3 +229,7 @@ h3 {
 .values-title { font-size: clamp(1.6rem, 3vw, 2.1rem); margin: 0; }
 .two-col p.eyebrow { color: var(--gold); }
 .directory .ext { font-family: var(--sans); font-size: .9rem; color: var(--gold); margin-left: 4px; }
+.eyebrow.group { margin-top: 56px; }
+.directory li.soon { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 22px 4px; }
+.directory li.soon .church { color: var(--ink-soft); }
+.directory li.soon .place { font-style: italic; text-transform: none; letter-spacing: 0; }
