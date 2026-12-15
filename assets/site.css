@@ -70,7 +70,7 @@ a:hover { color: var(--gold); }
 .hero h1 {
   font-family: var(--serif); font-weight: 500;
   font-size: clamp(3rem, 8vw, 5.5rem); line-height: 1.02;
-  margin: 0 0 20px; letter-spacing: -.01em;
+  margin: 0 0 20px; letter-spacing: -.01em; text-wrap: balance;
 }
 .hero p.lede {
   font-size: clamp(1.05rem, 2vw, 1.25rem);
