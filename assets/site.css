@@ -233,3 +233,9 @@ h3 {
 .directory li.soon { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 22px 4px; }
 .directory li.soon .church { color: var(--ink-soft); }
 .directory li.soon .place { font-style: italic; text-transform: none; letter-spacing: 0; }
+.works .rsvp {
+  display: none; margin-top: 8px; padding: 5px 14px; border-radius: 999px;
+  background: var(--water-deep); color: #fff; font-size: .8rem; font-weight: 600; text-decoration: none;
+}
+.works .rsvp:hover { background: var(--water); color: #fff; }
+.works li.rsvp-open .rsvp { display: inline-block; }
