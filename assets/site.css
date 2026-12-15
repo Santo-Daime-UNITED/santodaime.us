@@ -259,3 +259,4 @@ h3 {
   .brand-trail:has(.brand-here) .brand { font-size: 0; gap: 0; }
   .brand-trail:has(.brand-here) .brand svg { width: 26px; height: 26px; }
 }
+.faq-list details p a { color: var(--water); }

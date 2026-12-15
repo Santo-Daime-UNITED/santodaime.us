@@ -10,8 +10,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/site.css?v=202612142115">
-  <link rel="stylesheet" href="/assets/newcomer.css?v=202612142115">
+  <link rel="stylesheet" href="/assets/site.css?v=202612142136">
+  <link rel="stylesheet" href="/assets/newcomer.css?v=202612142136">
 </head>
 <body>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -157,7 +157,7 @@
           <p class="signoff"><em>Bom trabalho!</em> Have a good work!</p>
         </details>
 
-        <details>
+        <details id="foods">
           <summary>Foods to Avoid</summary>
           <p>Santo Daime contains an MAOI. Tyramine is an amino acid which is found in various foods, and can cause a severe occipital or temporal headache, sweating excessive dilatation of the pupils, stiff neck, palpitations, and the elevation of both diastolic and systolic blood pressure when taken with an MAOI. Foods that normally contain low amounts of tyramine may become a risk if unusually large quantities are consumed or if spoilage has occurred.</p>
           <p>The warnings about tyramine interaction sound very serious, because they are adapted from warnings about interactions with pharmaceutical MAOIs. Food interactions with Santo Daime is not as serious a matter as it is with pharmaceutical MAOIs. However, food interactions could conceivably be a concern for a person with severe high blood pressure or serious heart disease. People with these conditions, therefore, should follow the MAOI safety diet very strictly when taking Santo Daime.</p>
@@ -191,7 +191,7 @@
           </ul>
         </details>
 
-        <details>
+        <details id="medications">
           <summary>Herbs and Medications to Avoid</summary>
           <p>Santo Daime is a MAO-inhibiter. Interaction with certain drugs and medications (<em>including some over-the-counter drugs and certain herbs</em>) can potentially cause unfavourable interactions. You may need to be off these medications anywhere from 24 hours to 6 months before drinking the Santo Daime tea. Please consult with your medical provider. It is not allowed to combine the drinking of Santo Daime with the following medications:</p>
           <ul class="cols">
@@ -417,6 +417,15 @@
     </div>
   </footer>
 
-  <script src="/assets/newcomer.js?v=202612142115"></script>
+  <script src="/assets/newcomer.js?v=202612142136"></script>
+<script>
+    (function () {
+      function openHash() {
+        var d = location.hash && document.getElementById(location.hash.slice(1));
+        if (d && d.tagName === 'DETAILS') { d.open = true; d.scrollIntoView(); }
+      }
+      window.addEventListener('hashchange', openHash); openHash();
+    })();
+  </script>
 </body>
 </html>
