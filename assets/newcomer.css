@@ -4,7 +4,7 @@
 .site-header .save-status.ok { color: var(--water); }
 
 .nc-hero {
-  background: #161a40; color: #fff; text-align: center;
+  background: var(--water-deep); color: #fff; text-align: center;
   padding: clamp(56px, 8vw, 96px) 0 clamp(48px, 6vw, 72px);
 }
 .nc-hero h1 {
@@ -111,7 +111,7 @@ table.subst { width: 100%; border-collapse: collapse; font-size: .92rem; margin-
 .btn-dark { margin-top: 0; background: var(--water-deep); color: #fff; border: 0; cursor: pointer; font-family: var(--sans); }
 .btn-dark:hover { background: var(--water); color: #fff; }
 .finish .fine { font-size: .85rem; }
-.missing { background: #fff8ec; border: 1px solid var(--gold-soft); border-radius: 4px; padding: 16px 20px; font-size: .9rem; color: var(--ink); }
+.missing { background: #fdf6e0; border: 1px solid var(--gold-soft); border-radius: 4px; padding: 16px 20px; font-size: .9rem; color: var(--ink); }
 .missing ul { margin: 8px 0 12px; padding-left: 1.2em; color: var(--ink-soft); max-height: 220px; overflow: auto; }
 .missing a { color: var(--water); }
 

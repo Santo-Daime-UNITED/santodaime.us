@@ -1,12 +1,17 @@
 :root {
   --ink: #1d2a33;
   --ink-soft: #4a5a66;
-  --water: #1f4e5f;
-  --water-deep: #143440;
+  /* Flag of the Santo Daime: white, sun yellow, moon blue, star green */
+  --water: #1f5f8f;        /* flag blue, text-safe (links, accents) */
+  --water-deep: #123a5c;   /* deep flag blue (dark bands, buttons) */
+  --flag-blue: #3d8cc4;
+  --flag-green: #2e9a74;
+  --green: #1d6b4f;        /* flag green, text-safe */
+  --sun: #f2c230;          /* flag yellow (on dark backgrounds only) */
   --mist: #f4f6f5;
   --paper: #fbfaf7;
-  --gold: #a9812f;
-  --gold-soft: #e9dcc0;
+  --gold: #8a6510;         /* flag yellow, text-safe on light */
+  --gold-soft: #f2c230;
   --line: #dfe3e1;
   --serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
   --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -54,7 +59,7 @@ a:hover { color: var(--gold); }
 /* Hero */
 .hero {
   background:
-    radial-gradient(ellipse at 50% 120%, rgba(169,129,47,.18), transparent 60%),
+    radial-gradient(ellipse at 50% 120%, rgba(242,194,48,.16), transparent 60%),
     linear-gradient(180deg, var(--water-deep) 0%, var(--water) 100%);
   color: #fff;
   text-align: center;
@@ -183,7 +188,7 @@ h3 {
 
 /* Hero: the community's artwork on the left, whole; text on the right */
 .hero-art {
-  background: #161a40; text-align: left;
+  background: var(--water-deep); text-align: left;
   padding: clamp(48px, 6vw, 88px) 0;
 }
 .hero-split {
@@ -211,3 +216,10 @@ h3 {
   .brand, .brand-sub { font-size: 1.1rem; }
   .brand-trail { gap: 8px; }
 }
+
+/* Value cards carry the flag: sun, moon, star */
+.values .value:nth-child(1) { border-top-color: var(--sun); }
+.values .value:nth-child(2) { border-top-color: var(--flag-blue); }
+.values .value:nth-child(2) .num { color: var(--water); }
+.values .value:nth-child(3) { border-top-color: var(--flag-green); }
+.values .value:nth-child(3) .num { color: var(--green); }
