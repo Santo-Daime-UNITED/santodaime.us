@@ -180,3 +180,18 @@ h3 {
 }
 .text-link { font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--gold-soft); }
 .text-link:hover { border-color: var(--gold); }
+
+/* Hero with the community's artwork */
+.hero-art {
+  position: relative;
+  min-height: min(92vh, 860px);
+  display: flex; align-items: flex-end;
+  padding: 0 0 clamp(56px, 8vw, 96px);
+  background:
+    linear-gradient(180deg, rgba(16,14,48,0) 30%, rgba(16,14,48,.55) 62%, rgba(16,22,52,.94) 100%),
+    url("/assets/img/ceu-das-divinas-aguas-art.jpg") center 18% / cover no-repeat,
+    #161a40;
+}
+.hero-art .wrap { width: min(1080px, 100% - 48px); }
+.hero-art h1, .hero-art p.lede { text-shadow: 0 2px 18px rgba(8,8,30,.6); }
+.hero-art .eyebrow { color: var(--gold-soft); }
