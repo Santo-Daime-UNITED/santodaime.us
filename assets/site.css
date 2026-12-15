@@ -150,3 +150,11 @@ h3 {
   .two-col { grid-template-columns: 1fr; gap: 24px; }
   .nav { display: none; }
 }
+
+.notice {
+  border: 1px solid var(--gold-soft); border-left: 3px solid var(--gold);
+  background: #fff; border-radius: 4px;
+  padding: 18px 22px; margin-bottom: 48px;
+  font-size: .95rem; color: var(--ink-soft);
+}
+.notice strong { color: var(--ink); display: block; margin-bottom: 4px; }
