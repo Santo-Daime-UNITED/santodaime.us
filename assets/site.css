@@ -228,3 +228,4 @@ h3 {
 .mission-wrap { max-width: 820px; margin-bottom: 64px; }
 .values-title { font-size: clamp(1.6rem, 3vw, 2.1rem); margin: 0; }
 .two-col p.eyebrow { color: var(--gold); }
+.directory .ext { font-family: var(--sans); font-size: .9rem; color: var(--gold); margin-left: 4px; }
