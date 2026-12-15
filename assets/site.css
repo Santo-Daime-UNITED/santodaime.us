@@ -254,3 +254,8 @@ h3 {
 .faq-list details[open] summary::after { content: "\2212"; }
 .faq-list summary:hover { color: var(--water); }
 .faq-list details p { margin: 0 0 22px; color: var(--ink-soft); max-width: 70ch; }
+.brand-here { color: var(--ink-soft); }
+@media (max-width: 640px) {
+  .brand-trail:has(.brand-here) .brand { font-size: 0; gap: 0; }
+  .brand-trail:has(.brand-here) .brand svg { width: 26px; height: 26px; }
+}
