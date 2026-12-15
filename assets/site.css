@@ -188,10 +188,18 @@ h3 {
   display: flex; align-items: flex-end;
   padding: 0 0 clamp(56px, 8vw, 96px);
   background:
-    linear-gradient(180deg, rgba(16,14,48,0) 30%, rgba(16,14,48,.55) 62%, rgba(16,22,52,.94) 100%),
-    url("/assets/img/ceu-das-divinas-aguas-art.jpg") center 18% / cover no-repeat,
+    linear-gradient(180deg, rgba(16,14,48,0) 30%, rgba(16,14,48,.6) 55%, rgba(16,22,52,.94) 100%),
+    url("/assets/img/ceu-das-divinas-aguas-art.jpg") center 30% / cover no-repeat,
     #161a40;
 }
 .hero-art .wrap { width: min(1080px, 100% - 48px); }
 .hero-art h1, .hero-art p.lede { text-shadow: 0 2px 18px rgba(8,8,30,.6); }
 .hero-art .eyebrow { color: var(--gold-soft); }
+@media (max-width: 900px) {
+  .hero-art {
+    background:
+      linear-gradient(180deg, rgba(16,14,48,0) 30%, rgba(16,14,48,.6) 55%, rgba(16,22,52,.94) 100%),
+      url("/assets/img/ceu-das-divinas-aguas-art-1280.jpg") center 30% / cover no-repeat,
+      #161a40;
+  }
+}
