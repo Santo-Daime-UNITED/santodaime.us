@@ -181,24 +181,24 @@ h3 {
 .text-link { font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--gold-soft); }
 .text-link:hover { border-color: var(--gold); }
 
-/* Hero with the community's artwork: whole image on top, text below on the night-sky color */
+/* Hero: the community's artwork on the left, whole; text on the right */
 .hero-art {
-  position: relative;
-  display: block;
-  padding: calc(62.5vw + clamp(32px, 4vw, 56px)) 0 clamp(56px, 7vw, 96px);
-  background:
-    linear-gradient(180deg, rgba(22,26,64,0) 78%, #161a40 100%) top / 100% 62.5vw no-repeat,
-    url("/assets/img/ceu-das-divinas-aguas-art.jpg") top / 100% 62.5vw no-repeat,
-    #161a40;
+  background: #161a40; text-align: left;
+  padding: clamp(48px, 6vw, 88px) 0;
 }
+.hero-split {
+  display: grid; grid-template-columns: 1.15fr 1fr; gap: clamp(32px, 5vw, 72px); align-items: center;
+}
+.hero-img { width: 100%; height: auto; border-radius: 4px; box-shadow: 0 20px 50px rgba(0,0,0,.35); }
+.hero-art h1 { font-size: clamp(2.6rem, 5vw, 4.2rem); }
+.hero-art p.lede { margin: 0; max-width: 28em; }
 .hero-art .eyebrow { color: var(--gold-soft); }
 @media (max-width: 900px) {
-  .hero-art {
-    background:
-      linear-gradient(180deg, rgba(22,26,64,0) 70%, #161a40 100%) top / 100% 62.5vw no-repeat,
-      url("/assets/img/ceu-das-divinas-aguas-art-1280.jpg") top / 100% 62.5vw no-repeat,
-      #161a40;
-  }
+  .hero-art { padding: 0 0 56px; text-align: center; }
+  .hero-split { grid-template-columns: 1fr; gap: 32px; width: 100%; }
+  .hero-img { border-radius: 0; box-shadow: none; }
+  .hero-text { padding: 0 24px; }
+  .hero-art p.lede { margin: 0 auto; }
 }
 
 .brand-trail { display: flex; align-items: center; gap: 12px; min-width: 0; }
